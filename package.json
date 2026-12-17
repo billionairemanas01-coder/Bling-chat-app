@@ -1,0 +1,26 @@
+{
+  "name": "blinklive",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://billionairemanas01-coder:YOUR_TOKEN@github.com/billionairemanas01-coder/Bling-chat-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/billionairemanas01-coder/Bling-chat-app/issues"
+  },
+  "homepage": "https://github.com/billionairemanas01-coder/Bling-chat-app#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  }
+}
